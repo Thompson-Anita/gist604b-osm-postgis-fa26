@@ -1,10 +1,40 @@
 # GIST 604B – OSM & PostGIS
 
-Repository for working with OSM spatial data using PostgreSQL and PostGIS.
+# Colorado Post GIS Spatial Analysis Query Workflow
+
+**Student:** Anita Thompson
+
+**Course:** GIST 604B – Open Source GIS
+
+**Module:** M5 OSM & PostGIS Spatial Analysis
+
+**University of Arizona**
+
+## Project Description
+This project looked at 
+
+## Tools and Technologies
+- Open Street Map (OSM)
+- ESRI ArcPro
+- PostGIS
+- GeoPandas
+
+## What I Did
+In this project I ran four queries using data from OSM that was reviewed in ArcPro.  The four queries were:
+
+01 - Peaks in Colorado by Density
+
+02 - Hamlets (small towns) in Colorado by Density
+
+03 - Number of Hamlets within 1 mile of a named stream in Colorado
+
+04 - Stream Density in the Nature Preserves. 
+
+## How to View / Run
+The completed notebooks with code and queries are located under the notebook file osm_postgis_queries_colorado_Thompson.ipynb or at the link https://github.com/Thompson-Anita/gist604b-osm-postgis-fa26/blob/main/notebooks/osm_postgis_queries_colorado_Thompson.ipynb
 
 ## Repository Structure
 
-    .
     ├── .devcontainer/
     │   ├── Dockerfile
     │   └── devcontainer.json
