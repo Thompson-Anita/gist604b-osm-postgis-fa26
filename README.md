@@ -20,13 +20,18 @@ This project looked at
 - GeoPandas
 
 ## What I Did
-[3–5 bullet points summarizing the key tasks completed in this assignment.]
+In this project I ran four queries using data from OSM that was reviewed in ArcPro.  The four queries were:
+
+01 - Peaks in Colorado by Density
+
+02 - Hamlets (small towns) in Colorado by Density
+
+03 - Number of Hamlets within 1 mile of a named stream in Colorado
+
+04 - Stream Density in the Nature Preserves. 
 
 ## How to View / Run
-[Instructions for viewing the project. For example:
-- Link to live GitHub Pages site (if applicable)
-- How to run a Python script
-- How to open the map]
+The completed notebooks with code and queries are located under the notebook file osm_postgis_queries_colorado_Thompson.ipynb 
 
 ## Repository Structure
 
