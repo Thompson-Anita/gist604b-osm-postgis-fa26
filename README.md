@@ -31,7 +31,7 @@ In this project I ran four queries using data from OSM that was reviewed in ArcP
 04 - Stream Density in the Nature Preserves. 
 
 ## How to View / Run
-The completed notebooks with code and queries are located under the notebook file osm_postgis_queries_colorado_Thompson.ipynb 
+The completed notebooks with code and queries are located under the notebook file osm_postgis_queries_colorado_Thompson.ipynb or at the link https://github.com/Thompson-Anita/gist604b-osm-postgis-fa26/blob/main/notebooks/osm_postgis_queries_colorado_Thompson.ipynb
 
 ## Repository Structure
 
