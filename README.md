@@ -1,10 +1,35 @@
 # GIST 604B – OSM & PostGIS
 
-Repository for working with OSM spatial data using PostgreSQL and PostGIS.
+# Colorado Post GIS Spatial Analysis Query Workflow
+
+**Student:** Anita Thompson
+
+**Course:** GIST 604B – Open Source GIS
+
+**Module:** M5 OSM & PostGIS Spatial Analysis
+
+**University of Arizona**
+
+## Project Description
+This project looked at 
+
+## Tools and Technologies
+- Open Street Map (OSM)
+- ESRI ArcPro
+- PostGIS
+- GeoPandas
+
+## What I Did
+[3–5 bullet points summarizing the key tasks completed in this assignment.]
+
+## How to View / Run
+[Instructions for viewing the project. For example:
+- Link to live GitHub Pages site (if applicable)
+- How to run a Python script
+- How to open the map]
 
 ## Repository Structure
 
-    .
     ├── .devcontainer/
     │   ├── Dockerfile
     │   └── devcontainer.json
